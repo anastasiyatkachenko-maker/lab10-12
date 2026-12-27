@@ -1,0 +1,8 @@
+{
+  "sample_rate": 22050,
+  "n_fft": 2048,
+  "hop_length": 512,
+  "n_mfcc": 13,
+  "top_db": 30,
+  "output_dir": "results"
+}
